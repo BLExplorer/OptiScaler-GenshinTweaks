@@ -1,0 +1,15 @@
+# Private keys / certificates
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Local backups and intermediates
+*.bak
+*.bak-*
+*.unsigned*
+build/
+*.o
+*.out
+.DS_Store
+Thumbs.db
